@@ -1,0 +1,208 @@
+// FESTAFRIQUE FESTIVAL DATA
+
+const festivals = [
+  {
+    id: 1,
+    name: "Calabar Carnival",
+    country: "Nigeria",
+    location: "Calabar, Cross River State",
+    category: "Carnival",
+    period: "December",
+    image: "images/festivals/calabar-carnival.webp",
+    description:
+      "One of Africa's best-known street carnivals, featuring colourful costumes, music, dance and cultural displays.",
+    highlights: [
+      "Colourful carnival bands",
+      "Street parades",
+      "Traditional and contemporary music",
+      "Cultural performances",
+    ],
+  },
+  {
+    id: 2,
+    name: "Durbar Festival",
+    country: "Nigeria",
+    location: "Kano, Nigeria",
+    category: "Cultural",
+    period: "Eid celebrations",
+    image: "images/festivals/durbar.webp",
+    description:
+      "A spectacular traditional horse-riding celebration showcasing the heritage and pageantry of northern Nigeria.",
+    highlights: [
+      "Decorated horses",
+      "Traditional rulers",
+      "Cultural processions",
+      "Traditional music",
+    ],
+  },
+  {
+    id: 3,
+    name: "Osun-Osogbo Festival",
+    country: "Nigeria",
+    location: "Osogbo, Osun State",
+    category: "Religious",
+    period: "August",
+    image: "images/festivals/osun-osogbo.webp",
+    description:
+      "An annual cultural and spiritual festival held in honour of the Osun River deity.",
+    highlights: [
+      "Sacred grove ceremonies",
+      "Traditional processions",
+      "Cultural performances",
+      "Heritage celebrations",
+    ],
+  },
+  {
+    id: 4,
+    name: "Homowo Festival",
+    country: "Ghana",
+    location: "Accra, Ghana",
+    category: "Cultural",
+    period: "August–September",
+    image: "images/festivals/homowo.webp",
+    description:
+      "A Ga cultural festival celebrating the overcoming of hunger and commemorating community heritage.",
+    highlights: [
+      "Traditional food",
+      "Cultural dancing",
+      "Community celebrations",
+      "Traditional ceremonies",
+    ],
+  },
+  {
+    id: 5,
+    name: "Aboakyir Festival",
+    country: "Ghana",
+    location: "Winneba, Ghana",
+    category: "Cultural",
+    period: "May",
+    image: "images/festivals/aboakyir.webp",
+    description:
+      "A traditional festival of the Effutu people, known for its historical deer-hunting competition.",
+    highlights: [
+      "Traditional processions",
+      "Cultural displays",
+      "Community celebrations",
+      "Traditional drumming",
+    ],
+  },
+  {
+    id: 6,
+    name: "Cape Town International Jazz Festival",
+    country: "South Africa",
+    location: "Cape Town, South Africa",
+    category: "Music",
+    period: "March",
+    image: "images/festivals/cape-town-jazz.webp",
+    description:
+      "A major music event bringing together established and emerging jazz performers.",
+    highlights: [
+      "International performers",
+      "African jazz",
+      "Live music",
+      "Music experiences",
+    ],
+  },
+  {
+    id: 7,
+    name: "National Arts Festival",
+    country: "South Africa",
+    location: "Makhanda, South Africa",
+    category: "Arts",
+    period: "June–July",
+    image: "images/festivals/national-arts-festival.webp",
+    description:
+      "A major arts celebration featuring theatre, dance, visual arts, music and creative expression.",
+    highlights: [
+      "Theatre performances",
+      "Visual arts",
+      "Dance and music",
+      "Creative exhibitions",
+    ],
+  },
+  {
+    id: 8,
+    name: "Timkat Festival",
+    country: "Ethiopia",
+    location: "Across Ethiopia",
+    category: "Religious",
+    period: "January",
+    image: "images/festivals/timkat.webp",
+    description:
+      "An important Ethiopian Orthodox celebration commemorating the baptism of Jesus Christ.",
+    highlights: [
+      "Religious processions",
+      "Traditional clothing",
+      "Church ceremonies",
+      "Community celebrations",
+    ],
+  },
+  {
+    id: 9,
+    name: "Vodun Festival",
+    country: "Benin",
+    location: "Ouidah, Benin",
+    category: "Religious",
+    period: "January",
+    image: "images/festivals/vodoun.webp",
+    description:
+      "A celebration of Benin's Vodun heritage, traditions, spirituality and cultural identity.",
+    highlights: [
+      "Traditional ceremonies",
+      "Music and dancing",
+      "Cultural displays",
+      "Heritage activities",
+    ],
+  },
+  {
+    id: 10,
+    name: "Mombasa Carnival",
+    country: "Kenya",
+    location: "Mombasa, Kenya",
+    category: "Carnival",
+    period: "November",
+    image: "images/festivals/mombasa-carnival.webp",
+    description:
+      "A colourful celebration of Kenya's coastal cultures, music, dance and traditional dress.",
+    highlights: [
+      "Street parades",
+      "Traditional costumes",
+      "Music and dance",
+      "Coastal heritage",
+    ],
+  },
+  {
+    id: 11,
+    name: "Mawazine Festival",
+    country: "Morocco",
+    location: "Rabat, Morocco",
+    category: "Music",
+    period: "May–June",
+    image: "images/festivals/mawazine.webp",
+    description:
+      "An international music festival in Morocco featuring artists from Africa and around the world.",
+    highlights: [
+      "International concerts",
+      "African music",
+      "Live performances",
+      "Cultural exchange",
+    ],
+  },
+  {
+    id: 12,
+    name: "Festival au Désert",
+    country: "Mali",
+    location: "Mali",
+    category: "Music",
+    period: "Dates vary",
+    image: "images/festivals/festival-au-desert.webp",
+    description:
+      "A music and cultural gathering associated with Tuareg musical heritage and the Sahara region.",
+    highlights: [
+      "Traditional music",
+      "Tuareg heritage",
+      "Cultural exchange",
+      "Desert traditions",
+    ],
+  },
+];
