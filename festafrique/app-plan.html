@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="FestAfrique WDD 131 web application project plan."
+    />
+    <title>FestAfrique | Project Plan</title>
+    <link rel="stylesheet" href="site-plan.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>FestAfrique Project Plan</h1>
+      <h2>Ekpenyong Etim</h2>
+      <h2>WDD 131</h2>
+      <p class="tagline">Discover Africa Through Its Festivals</p>
+    </header>
+
+    <main>
+      <hr />
+
+      <h2>Overview</h2>
+
+      <h3>Purpose</h3>
+      <p>
+        FestAfrique is a web application designed to showcase the rich cultural
+        diversity of Africa through its festivals and celebrations. It provides
+        visitors with information about African festivals, including their
+        locations, cultural significance, descriptions, and celebration periods.
+        The application aims to promote cultural awareness and make discovering
+        African festivals easier for tourists, travelers, and cultural
+        enthusiasts.
+      </p>
+
+      <h3>Audience</h3>
+      <p>
+        The target audience includes tourists, travelers, cultural enthusiasts,
+        students, researchers, and anyone interested in exploring African
+        traditions and celebrations. It is particularly useful for people who
+        want to discover festivals in different African countries, learn about
+        their cultural significance, and identify interesting events to
+        experience.
+      </p>
+
+      <h3>Dynamic Elements</h3>
+      <p>
+        JavaScript will be used to make FestAfrique interactive and allow
+        visitors to explore festival information dynamically. Festival
+        information will be stored in an array of JavaScript objects. Functions
+        will generate festival cards and update the webpage through DOM
+        manipulation.
+      </p>
+
+      <ul>
+        <li>
+          <strong>Dynamic Festival Display:</strong> Display festival
+          information from an array of objects using JavaScript.
+        </li>
+        <li>
+          <strong>Search Functionality:</strong> Allow visitors to search for
+          festivals by name, country, or keyword.
+        </li>
+        <li>
+          <strong>Category Filtering:</strong> Filter festivals by categories
+          such as Cultural, Music, Religious, and Food.
+        </li>
+        <li>
+          <strong>Country Filtering:</strong> Allow visitors to select an
+          African country and view its festivals.
+        </li>
+        <li>
+          <strong>Festival Details:</strong> Display additional information
+          about a selected festival when its details button is clicked.
+        </li>
+        <li>
+          <strong>Featured Festivals:</strong> Dynamically display selected
+          festivals on the homepage.
+        </li>
+        <li>
+          <strong>Conditional Messages:</strong> Display appropriate messages
+          when no festivals match a search or filter.
+        </li>
+      </ul>
+
+      <p>
+        The project will demonstrate JavaScript objects, arrays, array methods
+        such as filter(), map(), and forEach(), functions, conditional
+        statements, event listeners, and DOM manipulation.
+      </p>
+
+      <hr />
+
+      <h2>Branding</h2>
+
+      <h3>Website Logo</h3>
+
+      <div class="logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-name">Fest<span>Afrique</span></span>
+      </div>
+
+      <p class="logo-description">
+        The FestAfrique logo combines a simple African-inspired decorative
+        symbol with the website name. The green represents African nature and
+        heritage, while the orange represents celebration, warmth, and energy.
+      </p>
+
+      <hr />
+
+      <h2>Style Guide</h2>
+
+      <h3>Color Palette</h3>
+
+      <p>
+        The colour palette is inspired by African landscapes, traditional
+        celebrations, and vibrant cultural expressions. Deep green provides a
+        strong foundation, orange and red add warmth and energy, and cream
+        provides a clean background for readable content.
+      </p>
+
+      <p>
+        Palette URL:
+        <a
+          href="https://coolors.co/1b4332-f4a261-d62828-f4f1de"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          https://coolors.co/1b4332-f4a261-d62828-f4f1de
+        </a>
+      </p>
+
+      <table class="colors">
+        <tbody>
+          <tr>
+            <th>Primary</th>
+            <th>Secondary</th>
+            <th>Accent 1</th>
+            <th>Accent 2</th>
+          </tr>
+          <tr>
+            <td class="primary">#1B4332</td>
+            <td class="secondary">#F4A261</td>
+            <td class="accent1">#D62828</td>
+            <td class="accent2">#F4F1DE</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Typography</h3>
+
+      <h4>Heading Font: Poppins</h4>
+      <p>
+        Poppins will be used for headings and titles because of its modern,
+        bold, and easily readable appearance.
+      </p>
+
+      <h4>Paragraph Font: Lato</h4>
+      <p>
+        Lato will be used for paragraphs, descriptions, and general website
+        content because it is clean and comfortable to read.
+      </p>
+
+      <h3>Navigation</h3>
+      <p>
+        The website will have a simple navigation menu containing Home, Explore
+        Festivals, and Countries. On smaller screens, the navigation will adapt
+        to a mobile menu.
+      </p>
+
+      <hr />
+
+      <h2>Pseudocode for the Project</h2>
+
+      <h3>1. Initialize Application</h3>
+      <ol>
+        <li>Create an array containing festival objects.</li>
+        <li>
+          Each object will contain the festival ID, name, country, location,
+          category, celebration month, description, and image.
+        </li>
+        <li>Select the necessary HTML elements using DOM selectors.</li>
+        <li>Display featured festivals on the homepage.</li>
+        <li>Display all available festivals on the Explore page.</li>
+      </ol>
+
+      <h3>2. Display Festivals</h3>
+      <ol>
+        <li>Create a function called displayFestivals().</li>
+        <li>Receive an array of festival objects.</li>
+        <li>Clear the existing festival display.</li>
+        <li>Loop through the array using forEach().</li>
+        <li>Create HTML elements for each festival.</li>
+        <li>
+          Display the festival image, name, country, category, and a button to
+          view more details.
+        </li>
+      </ol>
+
+      <h3>3. Search Festivals</h3>
+      <ol>
+        <li>Listen for input in the search field.</li>
+        <li>Get the keyword entered by the visitor.</li>
+        <li>Convert the keyword to lowercase.</li>
+        <li>
+          Use the filter() array method to search festival names, countries, and
+          descriptions.
+        </li>
+        <li>
+          If matching festivals are found, display the results. Otherwise,
+          display a no-results message.
+        </li>
+      </ol>
+
+      <h3>4. Filter Festivals</h3>
+      <ol>
+        <li>Listen for changes to the country and category selectors.</li>
+        <li>Get the selected country and category.</li>
+        <li>Filter the festival array based on the selections.</li>
+        <li>If both filters are selected, apply both conditions.</li>
+        <li>Display the matching festivals.</li>
+        <li>If no festivals match, display an appropriate message.</li>
+      </ol>
+
+      <h3>5. View Festival Details</h3>
+      <ol>
+        <li>Listen for clicks on festival detail buttons.</li>
+        <li>Identify the selected festival using its unique ID.</li>
+        <li>Find the corresponding festival object in the array.</li>
+        <li>Retrieve its information.</li>
+        <li>
+          Display the festival's full details in a modal or details section.
+        </li>
+        <li>Allow the visitor to close the details view.</li>
+      </ol>
+
+      <h3>6. Reset Filters</h3>
+      <ol>
+        <li>Listen for a click on the reset button.</li>
+        <li>Clear the search input.</li>
+        <li>Reset the country and category selections.</li>
+        <li>Display the complete festival collection again.</li>
+      </ol>
+
+      <hr />
+
+      <h2>Wireframes</h2>
+
+      <p>
+        The application will use a mobile-first responsive design. The
+        wireframes below illustrate the planned structure and arrangement of the
+        main website pages. The layouts will adapt to different screen sizes,
+        with festival cards displayed vertically on mobile devices and in
+        multiple columns on larger screens.
+      </p>
+
+      <h3>Landing Page (Homepage)</h3>
+      <p>
+        The homepage will introduce FestAfrique with a prominent welcome
+        message, a festival-themed hero image, a call-to-action button, featured
+        festivals, and a section for exploring festivals by country.
+      </p>
+
+      <div class="wireframe">
+        <div class="wf-header">
+          <strong>FestAfrique</strong>
+          <span>☰</span>
+        </div>
+        <div class="wf-hero">
+          <strong>Discover Africa Through Its Festivals</strong>
+          <p>Explore cultures, traditions and celebrations.</p>
+          <div class="wf-button">Explore Festivals</div>
+          <div class="wf-image">Hero Image</div>
+        </div>
+        <h4>Featured Festivals</h4>
+        <div class="wf-grid">
+          <div class="wf-card">Festival Image 1<br />Festival Name</div>
+          <div class="wf-card">Festival Image 2<br />Festival Name</div>
+        </div>
+        <h4>Explore by Country</h4>
+        <div class="wf-country">Nigeria | Ghana | Kenya | South Africa</div>
+        <div class="wf-footer">Footer | About | Contact</div>
+      </div>
+
+      <h3>Page 2: Explore Festivals</h3>
+      <p>
+        This page will display the available festivals in a card layout.
+        Visitors will be able to search by keyword and filter results by country
+        and festival category. Each festival card will provide a link or button
+        to view more details.
+      </p>
+
+      <div class="wireframe">
+        <div class="wf-header">
+          <strong>FestAfrique</strong>
+          <span>☰</span>
+        </div>
+        <h4>Explore African Festivals</h4>
+        <div class="wf-input">Search festivals...</div>
+        <div class="wf-filters">
+          <div>Country ▼</div>
+          <div>Category ▼</div>
+        </div>
+        <p class="wf-small">12 festivals found</p>
+        <div class="wf-grid">
+          <div class="wf-card">
+            Festival Image 1<br />Calabar Carnival<br />View Details
+          </div>
+          <div class="wf-card">
+            Festival Image 2<br />Homowo Festival<br />View Details
+          </div>
+          <div class="wf-card">
+            Festival Image 3<br />Timkat Festival<br />View Details
+          </div>
+          <div class="wf-card">
+            Festival Image 4<br />Durbar Festival<br />View Details
+          </div>
+        </div>
+        <div class="wf-footer">Footer | About | Contact</div>
+      </div>
+
+      <h3>Page 3: Festival Details</h3>
+      <p>
+        This page will display detailed information about a selected festival,
+        including its image, name, country, location, celebration period,
+        category, and cultural significance. Visitors will also have an option
+        to return to the festival listing.
+      </p>
+
+      <div class="wireframe">
+        <div class="wf-header">
+          <strong>FestAfrique</strong>
+          <span>☰</span>
+        </div>
+        <p class="wf-small">← Back to Festivals</p>
+        <div class="wf-image wf-detail-image">Festival Main Image</div>
+        <h4>Calabar Carnival</h4>
+        <div class="wf-tags">Nigeria | Cultural</div>
+        <div class="wf-detail">
+          <strong>Location</strong>
+          <p>Calabar, Cross River State, Nigeria</p>
+          <strong>Celebration Period</strong>
+          <p>December</p>
+          <strong>About the Festival</strong>
+          <p>
+            Information about the festival, its history, traditions, and
+            cultural significance.
+          </p>
+        </div>
+        <div class="wf-button">Back to Explore Festivals</div>
+        <div class="wf-footer">Footer | About | Contact</div>
+      </div>
+
+      <hr />
+
+      <h2>Project Requirements Checklist</h2>
+      <ul>
+        <li>Hosted website using GitHub Pages.</li>
+        <li>Relevant African festival images.</li>
+        <li>Mobile-first responsive design.</li>
+        <li>Valid semantic HTML and CSS.</li>
+        <li>JavaScript functions and DOM interaction.</li>
+        <li>JavaScript objects and arrays.</li>
+        <li>Array methods including filter(), map(), and forEach().</li>
+        <li>Conditional statements and event listeners.</li>
+        <li>Lighthouse Performance target: 90 or higher.</li>
+        <li>Lighthouse Accessibility target: 96 or higher.</li>
+      </ul>
+    </main>
+
+    <footer>
+      <p>FestAfrique | WDD 131 Final Project Plan</p>
+    </footer>
+  </body>
+</html>
